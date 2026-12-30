@@ -153,6 +153,7 @@ describe("dedicated product pages", () => {
         "action",
         "https://formspree.io/f/xkgjlnwg"
       );
+      expect(screen.getByRole("button", { name: "CONTACT US" })).toHaveAttribute("type", "submit");
       const select = screen.getByRole("combobox", { name: /interested in/i });
       expect(select).toHaveValue(
         id === "studio" ? "Pareto Studio (Core)" : "Borrowing"
@@ -178,7 +179,6 @@ describe("dedicated product pages", () => {
           within(breadcrumb).getByRole("link", { name: "Home" }),
         ]);
         expect(within(hero).queryByRole("button")).not.toBeInTheDocument();
-        expect(screen.getByRole("button", { name: "Send enquiry" })).toBeInTheDocument();
       }
       const ids = Array.from(container.querySelectorAll("[id]")).map(
         (node) => node.id

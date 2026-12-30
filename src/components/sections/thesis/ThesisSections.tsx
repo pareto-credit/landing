@@ -152,7 +152,6 @@ const ThesisSections = () => (
       }
       defaultInterest={GENERAL_CONTACT_INTEREST}
       interestOptions={thesisInterestOptions}
-      submitLabel="Send enquiry"
     />
   </>
 );

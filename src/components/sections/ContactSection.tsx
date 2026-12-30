@@ -24,7 +24,6 @@ interface ContactSectionProps {
   eyebrow?: string;
   title?: ReactNode;
   description?: ReactNode;
-  submitLabel?: string;
   className?: string;
   disclaimer?: string;
 }
@@ -35,7 +34,6 @@ const ContactSection = ({
   eyebrow = "GET IN TOUCH",
   title,
   description,
-  submitLabel = "Request Access",
   className,
   disclaimer,
 }: ContactSectionProps) => {
@@ -235,7 +233,7 @@ const ContactSection = ({
               size="lg"
               className="w-full font-semibold"
             >
-              {submitLabel}
+              CONTACT US
             </Button>
           </form>
           {disclaimer && (

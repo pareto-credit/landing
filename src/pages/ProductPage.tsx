@@ -109,7 +109,6 @@ export default function ProductPage({ id }: { id: ProductPageId }) {
         <ContactSection
           key={id}
           defaultInterest={vaults ? "Borrowing" : "Pareto Studio (Core)"}
-          submitLabel={vaults ? "Send enquiry" : undefined}
           title={
             vaults ? (
               <>

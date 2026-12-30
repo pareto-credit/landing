@@ -23,6 +23,8 @@ describe("ContactSection", () => {
     expect(screen.getByText("GET IN TOUCH")).toBeInTheDocument();
     expect(screen.getByLabelText(/how can we help you\?/i)).toBeInTheDocument();
 
+    expect(screen.getByRole("button", { name: "CONTACT US" })).toHaveAttribute("type", "submit");
+
     const interestedInSelect = screen.getByRole("combobox", {
       name: /interested in/i,
     });

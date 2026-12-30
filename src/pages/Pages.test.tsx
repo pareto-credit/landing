@@ -168,7 +168,7 @@ describe("ThesisPage", () => {
     expect(within(interest).getByRole("option", { name: "Investing in Pareto" })).toBeInTheDocument();
     fireEvent.change(interest, { target: { value: "Investing in Pareto" } });
     expect(new FormData(form).get("interestedIn")).toBe("Investing in Pareto");
-    expect(within(form).getByRole("button", { name: "Send enquiry" })).toBeVisible();
+    expect(within(form).getByRole("button", { name: "CONTACT US" })).toBeVisible();
   });
 
   it("keeps Why Pareto to four value propositions and removes retired destinations", () => {

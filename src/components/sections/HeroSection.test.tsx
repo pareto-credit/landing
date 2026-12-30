@@ -7,6 +7,19 @@ vi.mock("../three/Earth3D", () => ({
 }));
 
 describe("HeroSection", () => {
+  it("links directly to Pareto Studio", () => {
+    render(
+      <HeroSection
+        metrics={{ outstandingLoans: 0, creditExtended: 0 }}
+        isMetricsLoading={false}
+      />,
+    );
+
+    expect(
+      screen.getByRole("link", { name: "Explore Pareto studio" }),
+    ).toHaveAttribute("href", "https://studio.pareto.credit/");
+  });
+
   it("omits the Onchain Credit badge", () => {
     render(
       <HeroSection

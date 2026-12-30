@@ -115,7 +115,7 @@ describe("audience pages", () => {
     expect(screen.getByText("GET IN TOUCH")).toBeInTheDocument();
     expect(within(form).getByRole("combobox", { name: /interested in/i })).toHaveValue("Borrowing");
     expect(within(form).getByRole("checkbox", { name: /I consent to Pareto/i })).toBeRequired();
-    expect(within(form).getByRole("button", { name: "Send enquiry" })).toHaveAttribute("type", "submit");
+    expect(within(form).getByRole("button", { name: "CONTACT US" })).toHaveAttribute("type", "submit");
     expect(screen.queryByRole("link", { name: "Talk to us" })).not.toBeInTheDocument();
   });
 
@@ -140,7 +140,7 @@ describe("audience pages", () => {
     const page = personaPages.find((page) => page.id === "capital-providers")!;
     const form = screen.getByRole("form", { name: page.closing.title });
     expect(within(form).getByRole("combobox", { name: /interested in/i })).toHaveValue("Lending");
-    expect(within(form).getByRole("button", { name: "Send enquiry" })).toHaveAttribute("type", "submit");
+    expect(within(form).getByRole("button", { name: "CONTACT US" })).toHaveAttribute("type", "submit");
     expect(form).toHaveAccessibleDescription(page.disclaimer!);
     expect(within(screen.getByRole("region", { name: page.closing.title })).getByText(page.disclaimer!)).toBeVisible();
   });

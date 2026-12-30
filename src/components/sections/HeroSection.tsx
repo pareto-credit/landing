@@ -1,9 +1,9 @@
 import { motion } from "framer-motion";
 import Earth3D from "../three/Earth3D";
-import { Button } from "../ui/Button";
+import { Button, ButtonLink } from "../ui/Button";
 import { SectionContainer } from "../ui/Section";
 import { scrollToSection } from "../../lib/scrollToSection";
-import { requestContact } from "../../lib/siteNavigation";
+import { PARETO_STUDIO_URL } from "../../data/brand";
 import { AirportBoardNumber } from "../ui/AirportBoardNumber";
 import type { VanityMetrics } from "../../types/products";
 
@@ -65,14 +65,16 @@ const HeroSection = ({ metrics, isMetricsLoading }: HeroSectionProps) => {
             data-testid="hero-cta-group"
             className="flex w-full max-w-sm flex-col items-stretch justify-center gap-2.5 sm:max-w-none sm:flex-row sm:items-center sm:gap-4"
           >
-            <Button
+            <ButtonLink
               variant="primary"
               size="lg"
               className="w-full px-6 py-3 text-sm font-semibold sm:w-auto sm:px-8 sm:py-4 sm:text-base"
-              onClick={() => requestContact("Pareto Studio (Core)")}
+              href={PARETO_STUDIO_URL}
+              target="_blank"
+              rel="noopener noreferrer"
             >
-              Request Studio access
-            </Button>
+              Explore Pareto studio
+            </ButtonLink>
             <Button
               variant="white"
               size="lg"

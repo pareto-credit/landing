@@ -252,7 +252,6 @@ export default function PersonaPage({ id }: { id: PersonaPageId }) {
             />
           }
           description={page.closing.copy}
-          submitLabel="Send enquiry"
           disclaimer={page.disclaimer}
         />
       </main>
